@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Quiz Application</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="quiz-card">
+    <header>
+      <h1>Online Quiz</h1>
+      <p id="progress" class="progress-text">Question 1 of 10</p>
+      <div class="progress-bar"><div id="progress-fill"></div></div>
+    </header>
+
+    <section id="quiz-section">
+      <h2 id="question">Question text</h2>
+      <ul id="options" class="options"></ul>
+      <p id="feedback" class="feedback"></p>
+      <div class="controls">
+        <button id="prev-btn" class="btn secondary">Previous</button>
+        <button id="next-btn" class="btn primary">Next</button>
+      </div>
+    </section>
+
+    <section id="result-section" class="hidden">
+      <h2>Quiz Complete!</h2>
+      <p id="score-text" class="score"></p>
+      <p id="score-message"></p>
+      <button id="restart-btn" class="btn primary">Restart Quiz</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
